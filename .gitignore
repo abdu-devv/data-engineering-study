@@ -1,0 +1,9 @@
+@"
+.venv/
+.vscode/
+__pycache__/
+*.py[cod]
+spark-warehouse/
+metastore_db/
+derby.log
+"@ | Out-File -FilePath .gitignore -Encoding utf8
