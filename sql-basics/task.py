@@ -8,7 +8,7 @@ cursor = conn.cursor()
 cursor.executescript("""
 CREATE TABLE users (user_id INT, name Text, city TEXT);
 INSERT INTO users VALUES 
-     (1, 'Semen', 'Moscow'),
+     (1, 'Alex', 'Moscow'),
      (2, 'Andrey', 'Tver'), 
      (3, 'Elena', 'Omsk'),
      (4, 'Masha', 'Krasnodar')
