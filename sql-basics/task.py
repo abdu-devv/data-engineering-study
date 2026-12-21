@@ -9,7 +9,7 @@ cursor.executescript("""
 CREATE TABLE users (user_id INT, name Text, city TEXT);
 INSERT INTO users VALUES 
      (1, 'Semen', 'Moscow'),
-     (2, 'Andrey', 'Grazy'), 
+     (2, 'Andrey', 'Tver'), 
      (3, 'Elena', 'Omsk'),
      (4, 'Masha', 'Krasnodar')
 
